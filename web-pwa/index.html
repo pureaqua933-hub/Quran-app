@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Quran Pak — Al-Quran Al-Kareem &amp; Basri Academy</title>
+  <meta name="description" content="Quran Pak: 114 Surahs with Urdu translation and audio, Namaz timings, Qibla compass, 24+ daily Duain, Tasbeeh counter, and Basri Academy." />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Quran Pak" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash" class="splash" role="status" aria-label="Loading Quran Pak">
+    <img src="./assets/img_hero_mosque_gold.jpg" alt="" class="splash-bg" />
+    <div class="splash-overlay"></div>
+    <div class="splash-content">
+      <div class="splash-logo-ring">
+        <img src="./assets/img_quran_pak_logo.png" alt="Quran Pak Golden Logo" />
+      </div>
+      <div class="splash-arabic">القرآن الکریم</div>
+      <div class="splash-title">QURAN PAK</div>
+      <div class="splash-tagline">Read • Listen • Pray • Learn</div>
+    </div>
+  </div>
+
+  <!-- Main App Shell -->
+  <div class="app-shell">
+    <main id="viewport" class="screen-viewport" aria-live="polite"></main>
+
+    <!-- Bottom Navigation Bar (5 Tabs) -->
+    <nav id="bottomNav" class="bottom-nav" aria-label="Primary Navigation">
+      <button class="nav-item active" data-tab="home" aria-label="Home">
+        <span class="nav-pill" id="nav-icon-home"></span>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" data-tab="quran" aria-label="Quran">
+        <span class="nav-pill" id="nav-icon-quran"></span>
+        <span>Quran</span>
+      </button>
+      <button class="nav-item" data-tab="namaz" aria-label="Namaz">
+        <span class="nav-pill" id="nav-icon-namaz"></span>
+        <span>Namaz</span>
+      </button>
+      <button class="nav-item" data-tab="qibla" aria-label="Qibla">
+        <span class="nav-pill" id="nav-icon-qibla"></span>
+        <span>Qibla</span>
+      </button>
+      <button class="nav-item" data-tab="more" aria-label="More">
+        <span class="nav-pill" id="nav-icon-more"></span>
+        <span>More</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- City Selector Bottom Sheet -->
+  <div id="citySheet" class="modal-backdrop bottom hidden" role="dialog" aria-modal="true" aria-label="Select City">
+    <div class="sheet-box">
+      <div class="sheet-handle"></div>
+      <div>
+        <h2 class="disp gold-text" style="font-size:20px;">Select City</h2>
+        <p class="muted" style="font-size:12px;margin-top:3px;">
+          Prayer timings &amp; Qibla direction update instantly without needing GPS permission.
+        </p>
+      </div>
+      <div class="input-wrap">
+        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input id="citySearchInput" type="text" class="gold-input has-icon" placeholder="e.g. Jhelum, Lahore, London..." aria-label="Search city or country" />
+      </div>
+      <div id="cityList" class="city-list"></div>
+      <button id="closeCitySheet" class="btn-outlined" style="width:100%;">Close</button>
+    </div>
+  </div>
+
+  <!-- Generic Dialog Modal -->
+  <div id="modalOverlay" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modalContent" class="modal-box"></div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Hidden Audio Element for Surah Recitation -->
+  <audio id="surahAudio" preload="none"></audio>
+
+  <script src="./data.js"></script>
+  <script src="./prayer.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

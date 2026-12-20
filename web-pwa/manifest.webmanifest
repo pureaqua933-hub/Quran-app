@@ -1,0 +1,39 @@
+{
+  "name": "Quran Pak — Al-Quran Al-Kareem",
+  "short_name": "Quran Pak",
+  "description": "114 Surahs with Urdu translation & audio, Namaz timings, Qibla compass, 24+ daily Duain, Tasbeeh counter, and Basri Academy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Read Quran",
+      "short_name": "Quran",
+      "url": "./?tab=quran",
+      "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Namaz Timings",
+      "short_name": "Namaz",
+      "url": "./?tab=namaz",
+      "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
