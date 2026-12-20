@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Quran Pak</string>
+    <string name="app_tagline">Al-Quran Al-Kareem</string>
+    <string name="default_city_label">Jhelum, Punjab, Pakistan</string>
+    <string name="basri_academy_name">Basri Academy</string>
+    <string name="whatsapp_proof_instruction">Payment bhejne ke baad screenshot WhatsApp par bhejein</string>
+    <string name="international_payment_note">Send via Wise, Remitly or Bank Transfer</string>
+    <string name="form_submitted_title">Form Submitted</string>
+    <string name="form_submitted_message">Basri Academy will contact on WhatsApp</string>
+    <string name="i_have_paid_cta">I Have Paid - Send Proof on WhatsApp</string>
+    <string name="logo_content_description">Quran Pak Golden Logo</string>
+    <string name="back_content_description">Navigate back</string>
+</resources>
